@@ -1,0 +1,27 @@
+# NOTEBOOK NÁZEV: STŘÍBRNÁ VRSTVA — ČIŠTĚNÍ A INTEGRACE DAT
+# NAČTENÍ DAT Z BRONZOVÉ VRSTVY
+from pyspark.sql.functions import *
+
+df_zakaznici = spark.read.format("csv").option("header","true").load("Files/Eshop_Bronze_Zakaznici/Eshop_zakaznici.csv")
+df_objednavky = spark.read.format("csv").option("header","true").load("Files/Eshop_Bronze_Objednavky/Eshop_objednavky.csv")
+df_produkty = spark.read.format("csv").option("header","true").load("Files/Eshop_Bronze_Produkty/Eshop_produkty.csv")
+df_recenze = spark.read.json("Files/Eshop_Bronze_Recenze/Eshop_recenze.json")
+df_socialni_site = spark.read.json("Files/Eshop_Bronze_Socialni_Site/Eshop_socialni_site.json")
+df_web_logy = spark.read.json("Files/Eshop_Bronze_Web_Logy/Eshop_web_logy.json")
+
+# ČIŠTĚNÍ A OBOHACENÍ DAT
+df_objednavky = df_objednavky.dropna(subset = ["OrderID", "CustomerID", "ProductID", "OrderDate", "TotalAmount"])
+df_objednavky = df_objednavky.withColumn("OrderDate", to_date(col("OrderDate")))
+# display(df_objednavky)
+
+# SPOJENÍ SE ZÁKAZNÍKY A PRODUKTY
+df_objednavky = df_objednavky \
+    .join(df_zakaznici, on = 'CustomerID', how = "inner") \
+    .join(df_produkty, on = 'ProductID', how = "inner")
+
+# ZÁPIS DAT DO STŘÍBRNÉ VRSTVY
+df_objednavky.write.mode("overwrite").parquet("Files/Eshop_Silver_Objednavky/Eshop_objednavky")
+
+df_recenze.write.mode("overwrite").parquet("Files/Eshop_Silver_Recenze/Eshop_recenze")
+df_socialni_site.write.mode("overwrite").parquet("Files/Eshop_Silver_Socialni_Site/Eshop_socialni_site")
+df_web_logy.write.mode("overwrite").parquet("Files/Eshop_Silver_Web_Logy/Eshop_web_logy")

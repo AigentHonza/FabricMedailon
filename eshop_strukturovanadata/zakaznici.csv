@@ -1,0 +1,101 @@
+CustomerID,CustomerName,Email,Location,SignupDate,Vek,Segment
+ZAKAZ100,Barbora Procházková,barbora.prochazka@seznam.cz,Mladá Boleslav,2023-01-10,58,Pravidelný
+ZAKAZ101,Lucie Dvořáčková,lucie.dvorackova@email.cz,Hradec Králové,2023-09-14,19,VIP
+ZAKAZ102,Tomáš Novák,tomas.novak@gmail.com,Olomouc,2024-09-20,33,Příležitostný
+ZAKAZ103,Kateřina Horáková,katerina.horakova@seznam.cz,Zlín,2022-12-02,26,Pravidelný
+ZAKAZ104,David Krejčí,david.krejci@email.cz,Pardubice,2023-05-07,61,Neaktivní
+ZAKAZ105,Nikola Marková,nikola.markova@centrum.cz,Jihlava,2022-06-04,23,Neaktivní
+ZAKAZ106,Pavel Kovář,pavel.kovar@gmail.com,Liberec,2024-07-15,45,Pravidelný
+ZAKAZ107,Radek Blažek,radek.blazek@email.cz,Plzeň,2022-09-03,19,Pravidelný
+ZAKAZ108,Renata Beková,renata.bekova@seznam.cz,Ostrava,2024-01-27,31,Příležitostný
+ZAKAZ109,Jana Smolíková,jana.smolikova@gmail.com,Brno,2022-10-24,50,Neaktivní
+ZAKAZ110,Radoslav Černý,radoslav.cerny@email.cz,České Budějovice,2024-04-14,19,Neaktivní
+ZAKAZ111,Daniel Fiala,daniel.fiala@centrum.cz,Ústí nad Labem,2022-11-26,30,Neaktivní
+ZAKAZ112,Isabela Macháčková,isabela.machackova@gmail.com,Kladno,2025-02-08,44,Příležitostný
+ZAKAZ113,Šimon Dobrý,simon.dobry@email.cz,Opava,2024-12-23,46,Neaktivní
+ZAKAZ114,Kristýna Sedláčková,kristyna.sedlackova@seznam.cz,Havířov,2024-06-15,35,Pravidelný
+ZAKAZ115,Hana Dušková,hana.duskova@gmail.com,Frýdek-Místek,2024-10-25,66,Příležitostný
+ZAKAZ116,Melinda Gibsová,melinda.gibsova@email.cz,Karviná,2024-11-01,62,Nový
+ZAKAZ117,Amanda Procházková,amanda.prochazka@centrum.cz,Most,2024-10-17,39,VIP
+ZAKAZ118,Hana Weberová,hana.weberova@gmail.com,Teplice,2022-12-03,27,Příležitostný
+ZAKAZ119,Kateřina Vilímková,katerina.vilimkova@seznam.cz,Chomutov,2022-08-23,66,VIP
+ZAKAZ120,Šárka Greenová,sarka.greenova@email.cz,Děčín,2023-08-30,24,Pravidelný
+ZAKAZ121,Táňa Nováková,tana.novakova@gmail.com,Přerov,2023-09-17,42,Pravidelný
+ZAKAZ122,Michal Kaizer,michal.kaizer@email.cz,Jablonec nad Nisou,2025-03-05,40,VIP
+ZAKAZ123,Erika Lénerová,erika.lenerova@centrum.cz,Prostějov,2024-06-14,56,VIP
+ZAKAZ124,Michal Novák,michal.novak@seznam.cz,Třebíč,2024-07-19,69,Pravidelný
+ZAKAZ125,Lóra Vatsonová,lora.vatsonova@gmail.com,Nový Jičín,2024-02-11,64,Nový
+ZAKAZ126,Kristýna Lewisová,kristyna.lewisova@email.cz,Znojmo,2024-07-20,52,Pravidelný
+ZAKAZ127,Marisa Morganová,marisa.morganova@centrum.cz,Kroměříž,2025-04-21,42,Pravidelný
+ZAKAZ128,Magda Padillová,magda.padillova@gmail.com,Vsetín,2022-10-15,53,VIP
+ZAKAZ129,Alexandr Torres,alexandr.torres@seznam.cz,Šumperk,2022-08-28,58,Neaktivní
+ZAKAZ130,Ježíš Gordon,jezis.gordon@email.cz,Bohumín,2023-09-18,41,Neaktivní
+ZAKAZ131,Timotej Vrtílek,timotej.vrtilek@gmail.com,Kopřivnice,2023-03-29,30,Pravidelný
+ZAKAZ132,Jakub Dodsun,jakub.dodsun@centrum.cz,Trutnov,2023-12-07,20,Příležitostný
+ZAKAZ133,David Smola,david.smola@email.cz,Krnov,2023-09-23,67,VIP
+ZAKAZ134,Emily Weberová,emily.weberova@seznam.cz,Uherské Hradiště,2023-07-26,23,Příležitostný
+ZAKAZ135,Traviš Ritter,travis.ritter@gmail.com,Cheb,2024-10-01,24,Nový
+ZAKAZ136,Laura Johnsonová,laura.johnsononva@email.cz,Sokolov,2024-05-05,35,Nový
+ZAKAZ137,Bradislav Novotný,bradislav.novotny@centrum.cz,Strakonice,2023-03-16,58,VIP
+ZAKAZ138,Karin Hudsonová,karin.hudsonova@gmail.com,Písek,2024-03-06,28,VIP
+ZAKAZ139,Jakub Dřevař,jakub.drevar@seznam.cz,Tábor,2022-07-30,40,Příležitostný
+ZAKAZ140,Monika Sandovalová,monika.sandovalova@email.cz,Příbram,2024-10-18,60,VIP
+ZAKAZ141,Kevin Filipek,kevin.filipek@gmail.com,Kolín,2023-04-28,62,Pravidelný
+ZAKAZ142,Štefan Varga,stefan.varga@centrum.cz,Mladá Boleslav,2023-10-18,56,Příležitostný
+ZAKAZ143,Natálie Doylová,natalie.doylova@email.cz,Beroun,2024-10-20,52,Příležitostný
+ZAKAZ144,Leoš Acosta,leos.acosta@seznam.cz,Rakovník,2023-09-08,28,Nový
+ZAKAZ145,Monika Rodriguezová,monika.rodriguezova@gmail.com,Mělník,2023-06-26,42,VIP
+ZAKAZ146,Jozef Vlastník,jozef.vlastnik@email.cz,Nymburk,2023-02-04,58,Neaktivní
+ZAKAZ147,Michal Dlouhý,michal.dlouhy@centrum.cz,Poděbrady,2023-07-13,32,VIP
+ZAKAZ148,Marek Ramírez,marek.ramirez@gmail.com,Kutná Hora,2024-09-03,67,Pravidelný
+ZAKAZ149,Ruben Gaj,ruben.gaj@seznam.cz,Čáslav,2024-01-30,32,Pravidelný
+ZAKAZ150,Šejna Bellová,sejna.bellova@email.cz,Chrudim,2023-03-20,69,VIP
+ZAKAZ151,Kateřina Fišerová,katerina.fiserova@gmail.com,Svitavy,2022-09-30,43,VIP
+ZAKAZ152,Lucie Nováková,lucie.novakova@centrum.cz,Litomyšl,2022-06-16,22,Příležitostný
+ZAKAZ153,Zuzana Martínková,zuzana.martinkova@email.cz,Polička,2025-02-26,54,VIP
+ZAKAZ154,Kryštof Novák,krystof.novak@seznam.cz,Jevíčko,2023-04-01,31,Nový
+ZAKAZ155,David Hnědý,david.hnedy@gmail.com,Blansko,2023-05-08,43,Nový
+ZAKAZ156,Míša Santosová,misa.santosova@email.cz,Boskovice,2023-06-06,27,VIP
+ZAKAZ157,Tamara Smolíková,tamara.smolikova@centrum.cz,Vyškov,2025-05-10,26,Příležitostný
+ZAKAZ158,Eliška Bílá,eliska.bila@gmail.com,Kyjov,2025-04-19,65,Neaktivní
+ZAKAZ159,Kim Gibsonová,kim.gibsonova@seznam.cz,Hodonín,2022-07-09,52,VIP
+ZAKAZ160,Brajan Kohen,brajan.kohen@email.cz,Veselí nad Moravou,2023-03-26,65,Neaktivní
+ZAKAZ161,Tereza Collierová,tereza.collierova@gmail.com,Uherský Brod,2023-07-11,45,Neaktivní
+ZAKAZ162,Rebeka Edwardsová,rebeka.edwardsova@centrum.cz,Luhačovice,2022-08-02,43,VIP
+ZAKAZ163,Kateřina Šalamounová,katerina.salamounova@seznam.cz,Valašské Meziříčí,2023-03-10,32,Příležitostný
+ZAKAZ164,Brigita Danielsová,brigita.danielsova@email.cz,Rožnov pod Radhoštěm,2024-12-09,50,Nový
+ZAKAZ165,František Procházka,frantisek.prochazka@gmail.com,Vsetin,2024-03-24,23,Pravidelný
+ZAKAZ166,Luisa Sanchezová,luisa.sanchezova@centrum.cz,Zlín,2023-05-07,25,Příležitostný
+ZAKAZ167,Latoya Bílá,latoya.bila@email.cz,Otrokovice,2023-07-24,58,Příležitostný
+ZAKAZ168,Linda Maseyová,linda.maseyova@gmail.com,Holešov,2024-10-19,68,Nový
+ZAKAZ169,Cynthia Lawsonová,cynthia.lawsonova@seznam.cz,Kroměříž,2024-03-12,56,Pravidelný
+ZAKAZ170,Robin Duranová,robin.duranova@email.cz,Bystřice pod Hostýnem,2023-01-07,42,Nový
+ZAKAZ171,Zachary Bankas,zachary.bankas@centrum.cz,Napajedla,2023-02-18,56,Nový
+ZAKAZ172,Latoya Hillová,latoya.hillova@gmail.com,Uherské Hradiště,2022-07-31,51,VIP
+ZAKAZ173,Radoslav Vašek,radoslav.vasek@seznam.cz,Staré Město,2024-01-20,53,Pravidelný
+ZAKAZ174,Pamela Hillová,pamela.hillova@email.cz,Kunovice,2025-05-04,61,Pravidelný
+ZAKAZ175,Luisa Wrightová,luisa.wrightova@gmail.com,Buchlovice,2022-07-30,61,Neaktivní
+ZAKAZ176,Antonín Novák,antonin.novak@centrum.cz,Velehrad,2022-10-04,66,VIP
+ZAKAZ177,Jess Popeová,jess.popeova@email.cz,Dolní Němčí,2023-06-26,67,VIP
+ZAKAZ178,Amy Masonová,amy.masonova@seznam.cz,Strážnice,2024-03-15,25,VIP
+ZAKAZ179,Jiří Hernandez,jiri.hernandez@gmail.com,Veselí nad Moravou,2025-01-28,45,Příležitostný
+ZAKAZ180,Viki Daughertyová,viki.daughertyova@email.cz,Kyjov,2023-09-21,47,Pravidelný
+ZAKAZ181,Štěpánka Simpsonová,stepanka.simpsonova@centrum.cz,Hodonín,2024-01-23,64,VIP
+ZAKAZ182,Tyleř Barett,tyler.barett@gmail.com,Břeclav,2024-07-04,50,Příležitostný
+ZAKAZ183,Cindy Hensleyová,cindy.hensleyova@seznam.cz,Mikulov,2024-01-24,50,Pravidelný
+ZAKAZ184,Šeryl Arellanová,seryl.arellanova@email.cz,Hustopeče,2022-06-12,58,VIP
+ZAKAZ185,Donna Mcintoshová,donna.mcintoshova@gmail.com,Pohořelice,2024-07-15,58,Neaktivní
+ZAKAZ186,Tomáš Šedý,tomas.sedy@centrum.cz,Znojmo,2025-02-12,56,Příležitostný
+ZAKAZ187,Stevan Hnědý,stevan.hnedy@email.cz,Moravský Krumlov,2025-01-03,27,VIP
+ZAKAZ188,Eliška Alvarezová,eliska.alvarezova@seznam.cz,Ivančice,2023-07-01,66,Příležitostný
+ZAKAZ189,Roberta Stricklandová,roberta.stricklandova@gmail.com,Rosice,2024-06-29,52,Neaktivní
+ZAKAZ190,Zuzana Barnettová,zuzana.barnettova@email.cz,Šlapanice,2024-03-23,18,Neaktivní
+ZAKAZ191,Marisa Barnettová,marisa.barnettova@centrum.cz,Kuřim,2023-06-19,38,Nový
+ZAKAZ192,Jenifer Garciaová,jenifer.garciaova@gmail.com,Tišnov,2024-03-23,19,Pravidelný
+ZAKAZ193,Marek Daviš,marek.davis@seznam.cz,Blansko,2022-11-16,41,VIP
+ZAKAZ194,Brian Král,brian.kral@email.cz,Boskovice,2025-03-28,33,Pravidelný
+ZAKAZ195,Štefan Lopéz,stefan.lopez@gmail.com,Letovice,2024-08-28,33,Neaktivní
+ZAKAZ196,Kelly Freemanová,kelly.freemanova@centrum.cz,Olešnice,2023-05-21,23,Pravidelný
+ZAKAZ197,Dustin Gill,dustin.gill@email.cz,Velké Meziříčí,2022-09-24,64,Nový
+ZAKAZ198,Yvona Davisová,yvona.davisova@seznam.cz,Třebíč,2024-11-03,70,Pravidelný
+ZAKAZ199,Anita Ruizová,anita.ruizova@gmail.com,Náměšť nad Oslavou,2023-09-22,66,Neaktivní

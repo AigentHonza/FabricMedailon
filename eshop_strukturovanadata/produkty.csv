@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,Stock,UnitPrice,Hodnoceni,Sleva_procent
+PROD200,Oblek,Móda,83,192,3.6,5
+PROD201,Míč,Sport,325,300,1.1,10
+PROD202,Džíny,Móda,314,253,2.1,0
+PROD203,Počítač,Elektronika,486,857,1.9,0
+PROD204,Jídelní stůl,Domácnost,236,409,3.9,5
+PROD205,Tričko,Móda,164,961,3.7,0
+PROD206,Židle,Domácnost,367,181,4.6,25
+PROD207,Designová kabelka,Móda,261,865,1.3,20
+PROD208,Pohovka,Domácnost,297,288,2.7,10
+PROD209,Ponožky,Sport,142,409,1.1,5
+PROD210,Postel,Domácnost,351,190,1.9,15
+PROD211,Boty,Móda,478,460,3.0,0
+PROD212,Golfová sada,Sport,140,839,1.1,5
+PROD213,Prsten,Móda,356,987,1.8,0
+PROD214,Hodinky,Elektronika,471,778,3.6,15
+PROD215,Sada na líčení,Móda,186,583,3.2,20
+PROD216,Lyžařský oblek,Sport,240,653,1.9,10
+PROD217,Náhrdelník,Móda,490,494,3.4,0
+PROD218,Plavky,Sport,120,497,4.2,5
+PROD219,Židle,Domácnost,194,615,1.0,15
+PROD220,Turistická sada,Sport,272,515,4.2,5
+PROD221,iPad,Elektronika,294,425,3.8,25
+PROD222,Nike boty,Sport,33,836,2.4,20
+PROD223,Kolo,Sport,355,539,1.6,25
+PROD224,Konvice,Elektronika,202,647,4.8,0
+PROD225,Laptop Lenovo,Elektronika,199,891,2.3,10
+PROD226,Reproduktor,Elektronika,345,746,1.4,0
+PROD227,Baseball,Sport,241,141,1.4,5
+PROD228,Závěsy,Domácnost,21,747,4.4,10
+PROD229,Sportovní dres,Sport,80,363,3.4,20
+PROD230,Sluneční brýle,Móda,319,142,4.2,20
+PROD231,Úložné boxy,Domácnost,310,336,3.9,15
+PROD232,Světelné těleso,Domácnost,131,625,3.1,5
+PROD233,Koberec,Domácnost,208,822,4.9,0
+PROD234,Večeřní set,Elektronika,406,114,2.5,25
+PROD235,Povlečení,Domácnost,427,684,3.2,0
+PROD236,Zlatý prsten 16 karátů,Móda,461,575,4.3,0
+PROD237,Fitness hodinky černé,Elektronika,120,958,3.5,0
+PROD238,Knihovna,Domácnost,443,329,4.4,0
+PROD239,Fotoaparát,Elektronika,467,153,3.3,0
+PROD240,Kočárek,Móda,269,487,3.8,20
+PROD241,Běžecký pás,Elektronika,182,337,1.2,0
+PROD242,Motokára,Sport,108,190,1.9,20
+PROD243,Monitor,Elektronika,256,614,2.2,20
+PROD244,Kalhoty,Móda,151,759,1.3,25
+PROD245,Sekačka na trávu,Domácnost,203,864,1.9,10
+PROD246,Lyžařské boty,Sport,244,538,1.4,0
+PROD247,Matrace,Domácnost,425,299,2.1,0
+PROD248,Bazén s míčky,Sport,382,332,3.5,10
+PROD249,Konferenční stolek,Domácnost,120,882,2.5,15

@@ -1,0 +1,30 @@
+# NOTEBOOK NÁZEV: ZLATÁ VRSTVA — TRANSFORMACE A AGREGACE DAT ESHOPU
+from pyspark.sql.functions import *
+
+Orders_df = spark.read.parquet("Files/Eshop_Silver_Objednavky/Eshop_objednavky")
+
+reviews_df = spark.read.parquet("Files/Eshop_Silver_Recenze/Eshop_recenze")
+social_df = spark.read.parquet("Files/Eshop_Silver_Socialni_Site/Eshop_socialni_site")
+weblogs_df = spark.read.parquet("Files/Eshop_Silver_Web_Logy/Eshop_web_logy")
+display(social_df)
+
+# KPI1: Agregace dat webových logů pro měření zapojení uživatelů na každé stránce a akci.
+# weblogs_df = spark.read.parquet("Files/Eshop_Silver_Web_Logy/Eshop_web_logy")
+weblogs_df = weblogs_df.groupBy("user_id", "page", "action").count()
+weblogs_df.write.mode("overwrite").parquet("Files/Eshop_Gold_Web_Logy/Eshop_web_logy")
+#display(weblogs_df)
+
+# KPI2: Agregace nestrukturovaných dat ze sociálních sítí pro sledování trendů sentimentu napříč různými platformami.
+#social_df = spark.read.parquet("Files/Eshop_Silver_Socialni_Site/Eshop_socialni_site")
+social_df = social_df.groupBy("platform", "sentiment").count()
+social_df.write.mode("overwrite").parquet("Files/Eshop_Gold_Socialni_Site/Eshop_socialni_site")
+# display(social_df)
+
+# KPI3: Agregace recenzí produktů pro výpočet průměrného hodnocení každého produktu.
+#reviews_df = spark.read.parquet("Files/Eshop_Silver_Recenze/Eshop_recenze")
+reviews_df = reviews_df.groupBy("product_id").agg(avg("rating").alias("PrumHodnoceni"))
+reviews_df.write.mode("overwrite").parquet("Files/Eshop_Gold_Recenze/Eshop_recenze")
+#display(reviews_df)
+
+
+Orders_df.write.mode("overwrite").parquet("Files/Eshop_Gold_Objednavky/Eshop_objednavky")

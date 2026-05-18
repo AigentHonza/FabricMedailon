@@ -1,0 +1,17 @@
+[
+    {
+        "source_url" : "refs/heads/main/Eshop_UnstructuredData/recenze.json",
+        "sink_folder" : "Eshop_Bronze_Recenze",
+        "sink_file" : "Eshop_recenze.json"
+    },
+    {
+        "source_url" : "refs/heads/main/Eshop_UnstructuredData/socialni_site.json",
+        "sink_folder" : "Eshop_Bronze_Socialni_Site",
+        "sink_file" : "Eshop_socialni_site.json"
+    },
+    {
+        "source_url" : "refs/heads/main/Eshop_UnstructuredData/web_logy.json",
+        "sink_folder" : "Eshop_Bronze_Web_Logy",
+        "sink_file" : "Eshop_web_logy.json"
+    }
+]

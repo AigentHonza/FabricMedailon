@@ -1,0 +1,17 @@
+[
+    {
+        "source_url" : "refs/heads/main/Eshop_StructuredData/objednavky.csv",
+        "sink_folder" : "Eshop_Bronze_Objednavky",
+        "sink_file" : "Eshop_objednavky.csv"
+    },
+    {
+        "source_url" : "refs/heads/main/Eshop_StructuredData/zakaznici.csv",
+        "sink_folder" : "Eshop_Bronze_Zakaznici",
+        "sink_file" : "Eshop_zakaznici.csv"
+    },
+    {
+        "source_url" : "refs/heads/main/Eshop_StructuredData/produkty.csv",
+        "sink_folder" : "Eshop_Bronze_Produkty",
+        "sink_file" : "Eshop_produkty.csv"
+    }
+]
